@@ -1,0 +1,10 @@
+for mac 
+python3 -m venv venv 
+
+
+
+for windows venv\Scripts\activate
+
+
+1 - virtual environment
+2 - uvicorn main:app --reload
